@@ -3,7 +3,7 @@
 
 package:
   name: r-nodiv
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9b0a08f46f20e4ac8ad32e807747ded5c2ed09c431a422fb67cce8989e1e386c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
